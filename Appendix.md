@@ -125,18 +125,16 @@ Peer or self spot-check: Manually check selected values against the original syn
 The results should be recorded after completing these checks.
 
 5. Verification Results
-
-Complete this section after performing the actual checks.
-
-R script execution: [Record result]
-Dataset display: [Record result]
-Summary statistics: [Record result]
-Scatter plot: [Record result]
-Spreadsheet calculation: [Record result]
-Independent cross-check: [Record result]
-Self spot-check: [Record result]
-README preview: [Record result]
-R Markdown knitting: [Record result]
+R script execution: Successfully executed in RStudio.
+Dataset: All 10 synthetic student records displayed correctly.
+Summary statistics: Reviewed in RStudio.
+Scatter plot: Generated successfully.
+Spreadsheet calculation: Average study hours, attendance, and final scores calculated independently in Excel.
+Independent cross-check: Excel averages compared with R summary statistics.
+Self spot-check: Student records 1, 5, and 10 compared between Excel and R.
+Additional calculation check: One average independently checked using SUM divided by COUNT.
+README preview: Reviewed on GitHub.
+R Markdown knitting: Successfully knitted into HTML.  
 6. Ethical Use of AI
 
 ChatGPT was used as a learning and documentation assistant.
