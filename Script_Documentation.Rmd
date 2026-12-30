@@ -1,0 +1,118 @@
+title: "Student Performance Analysis" author: "Mohamed Ould Sidi" date: "December 29, 2026" output: html_document
+
+AI Assistance Declaration: I used ChatGPT (GPT-6) for documentation planning, drafting, and formatting suggestions. Prompts used are recorded in Appendix.md. I verified the documentation by reviewing the R script and testing it in RStudio. I am responsible for the accuracy and originality of this work.
+
+1. Purpose
+
+The purpose of this project is to explore student performance using R programming.
+
+The project uses a synthetic dataset containing information about study hours, attendance, and final scores.
+
+The main objective is to understand the data, calculate average values, and create a graph showing the relationship between study hours and final scores.
+
+2. Required Packages
+
+The project uses two main R packages:
+
+ggplot2: Used to create graphs and visualizations.
+dplyr: Used to organize and summarize data.
+
+The following code installs the required packages:
+
+install.packages("ggplot2")
+install.packages("dplyr")
+
+
+Load the packages using:
+
+library(ggplot2)
+library(dplyr)
+
+3. Inputs
+
+The script uses a synthetic dataset created directly in R.
+
+The dataset contains 10 fictional student records.
+
+The following columns are included:
+
+Column	Description
+student_id	Unique student number
+study_hours	Number of hours spent studying
+attendance	Attendance percentage
+final_score	Final student score
+
+No external data files are required.
+
+4. Main R Script
+
+The main script is called student_analysis.R.
+
+It creates the dataset, calculates summary statistics, and produces a scatter plot.
+
+To run the script, use:
+
+source("student_analysis.R")
+
+5. Data Analysis
+
+The script uses the summarise() function from dplyr to calculate average values.
+
+The following code shows how the summary statistics are calculated:
+
+student_summary <- student_data %>%
+  summarise(
+    average_study_hours = mean(study_hours),
+    average_attendance = mean(attendance),
+    average_final_score = mean(final_score)
+  )
+
+
+This provides a basic overview of student performance.
+
+6. Data Visualization
+
+The project uses ggplot2 to create a scatter plot.
+
+The graph compares the number of study hours with the final scores.
+
+ggplot(student_data,
+       aes(x = study_hours, y = final_score)) +
+  geom_point(color = "blue", size = 3) +
+  labs(
+    title = "Study Hours and Student Performance",
+    x = "Study Hours",
+    y = "Final Score"
+  ) +
+  theme_minimal()
+
+7. Outputs
+
+After running the R script, the following outputs are produced:
+
+The synthetic student dataset.
+Average study hours.
+Average attendance.
+Average final scores.
+A scatter plot comparing study hours and final scores.
+
+The results are displayed in the RStudio Console and Plots panel when the script is run directly.
+
+8. Running the Analysis
+
+The following code runs the complete analysis script:
+
+source("student_analysis.R")
+
+
+To demonstrate the complete script in this R Markdown document, the following code chunk runs it:
+
+source("student_analysis.R")
+
+9. Conclusion
+
+This project demonstrates how R can be used to organize, summarize, and visualize data.
+
+It also provides basic practice with R packages and data visualization.
+
+Since the dataset is synthetic, the results are only for educational purposes and should not be used to make conclusions about real students.
